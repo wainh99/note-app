@@ -3,23 +3,23 @@ main = "index.js"
 compatibility_date = "2024-01-01"
 compatibility_flags = ["nodejs_compat"]
 
-# D1Êı¾İ¿â°ó¶¨£¨²¿ÊğÇ°Ìæ»»ÎªÄãµÄÊµ¼ÊID£©
+# D1æ•°æ®åº“ç»‘å®šï¼ˆéƒ¨ç½²å‰æ›¿æ¢ä¸ºä½ çš„å®é™…IDï¼‰
 [[d1_databases]]
 binding = "DB"
 database_name = "note-db"
-database_id = "YOUR_D1_DATABASE_ID" # Ìæ»»ÎªÄãµÄD1Êı¾İ¿âID
+database_id = "d7d1d7f8-f9a8-4876-8762-b4f4eb72a85d" # æ›¿æ¢ä¸ºä½ çš„D1æ•°æ®åº“ID
 
-# R2´æ´¢Í°°ó¶¨
+# R2å­˜å‚¨æ¡¶ç»‘å®š
 [[r2_buckets]]
 binding = "R2_BUCKET"
-bucket_name = "note-images" # Ìæ»»ÎªÄãµÄR2Í°Ãû
+bucket_name = "note-images" # æ›¿æ¢ä¸ºä½ çš„R2æ¡¶å
 
-# »·¾³±äÁ¿£¨²¿ÊğÊ±ÔÚCloudflare¿ØÖÆÌ¨ÅäÖÃ¸ü°²È«£©
+# ç¯å¢ƒå˜é‡ï¼ˆéƒ¨ç½²æ—¶åœ¨Cloudflareæ§åˆ¶å°é…ç½®æ›´å®‰å…¨ï¼‰
 [vars]
-ADMIN_PASS = "admin:YOUR_ADMIN_PASSWORD" # ¸ñÊ½£ºÓÃ»§Ãû:ÃÜÂë£¬ÀıÈç admin:123456
-R2_DOMAIN = "YOUR_R2_PUBLIC_DOMAIN" # Ìæ»»ÎªÄãµÄR2ÓòÃû
+ADMIN_PASS = "admin:hehe1234" # æ ¼å¼ï¼šç”¨æˆ·å:å¯†ç ï¼Œä¾‹å¦‚ admin:123456
+R2_DOMAIN = "https://pub-99b28e7fe0664d148eb217099de6eea4.r2.dev" # æ›¿æ¢ä¸ºä½ çš„R2åŸŸå
 
-# ×Ô¶¨ÒåÓòÃûÂ·ÓÉ£¨¿ÉÑ¡£¬Ò²¿ÉÔÚCloudflare¿ØÖÆÌ¨ÅäÖÃ£©
+# è‡ªå®šä¹‰åŸŸåè·¯ç”±ï¼ˆå¯é€‰ï¼Œä¹Ÿå¯åœ¨Cloudflareæ§åˆ¶å°é…ç½®ï¼‰
 [[routes]]
 pattern = "abc.com/*"
-zone_id = "YOUR_CLOUDFLARE_ZONE_ID" # Ìæ»»ÎªÄãµÄÓòÃûZone ID
+zone_id = "YOUR_CLOUDFLARE_ZONE_ID" # æ›¿æ¢ä¸ºä½ çš„åŸŸåZone ID
