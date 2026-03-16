@@ -1,0 +1,25 @@
+name = "note-app-worker"
+main = "index.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# D1数据库绑定（部署前替换为你的实际ID）
+[[d1_databases]]
+binding = "DB"
+database_name = "note-db"
+database_id = "YOUR_D1_DATABASE_ID" # 替换为你的D1数据库ID
+
+# R2存储桶绑定
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "note-images" # 替换为你的R2桶名
+
+# 环境变量（部署时在Cloudflare控制台配置更安全）
+[vars]
+ADMIN_PASS = "admin:YOUR_ADMIN_PASSWORD" # 格式：用户名:密码，例如 admin:123456
+R2_DOMAIN = "YOUR_R2_PUBLIC_DOMAIN" # 替换为你的R2域名
+
+# 自定义域名路由（可选，也可在Cloudflare控制台配置）
+[[routes]]
+pattern = "abc.com/*"
+zone_id = "YOUR_CLOUDFLARE_ZONE_ID" # 替换为你的域名Zone ID
