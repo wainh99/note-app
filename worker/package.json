@@ -1,0 +1,11 @@
+{
+  "name": "note-app-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for note app",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
